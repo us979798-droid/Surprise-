@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Valentine ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff4d6d, #ff8fab);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 2.6em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
+    .heart {
+      font-size: 90px;
+      animation: beat 1s infinite;
+      margin: 20px 0;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 35px;
+      padding: 15px 35px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #ff4d6d;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffe3ec;
+    }
+
+    #surprise {
+      display: none;
+      margin-top: 35px;
+      font-size: 1.5em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Hey My Love 💕</h1>
+    <h2>This is just for you</h2>
+
+    <div class="heart">❤️</div>
+
+    <p>
+      I may not be perfect, but my feelings for you are real.
+      You make my days brighter, my smile wider,
+      and my heart happier.  
+      I’m really lucky to have you.
+    </p>
+
+    <button onclick="showSurprise()">Will you be my Valentine? 💌</button>
+
+    <div id="surprise">
+      Of course you will 😄❤️  
+      Happy Valentine’s Day!  
+      <br><br>
+      — From Ujjwal 💖
+    </div>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
